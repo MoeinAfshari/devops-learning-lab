@@ -1,4 +1,18 @@
-# Day 4: Bash Scripting
+# Day 4 - Bash Scripting
+
+## Bash script examples
+
+I have some Bash script examples and a main example that it's a log summary.
+- [Log summary](/main_script/log_summary.sh)
+- [Array](/examples/1.arrays.sh)
+- [Return values](/examples/2.return_values.sh)
+- [File inspector](/examples/3.file_inspector.sh)
+- [System tool](/examples/4.system_tool.sh)
+- [Error handling](/examples/error_handling.sh)
+
+## Troubleshooting
+
+[Troubleshooting](troubleshooting.md) is a section that includes 4 scenarios.
 
 ## Standard Bash script structure
 

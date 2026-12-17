@@ -1,6 +1,6 @@
-# Troubleshooting Tasks
+## Troubleshooting Tasks
 
-## Bug Investigation
+### Bug Investigation
 
 1. Scenario 1: Problem with files with spaces.
 We have a script that scans files in a directory, but it doesn't work properly on some file names.

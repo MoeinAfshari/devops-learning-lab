@@ -1,4 +1,4 @@
-# Troubleshooting Tasks
+## Troubleshooting Tasks
 
 1. You have a local branch that doesn't exist on the remote. You need to publish it and set up the upstream for it.
 Answer:

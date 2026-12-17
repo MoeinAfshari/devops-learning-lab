@@ -1,4 +1,4 @@
-# Day 3: Advanced Git
+# Day 3 - Advanced Git
 
 ## HEAD and Branch
 
@@ -140,6 +140,11 @@ git push -u origin branch_name
 ```Bash
 git pull origin main
 ```
+
+## Troubleshooting
+
+[Troubleshooting](troubleshooting.md) section includes 4 parts.
+Each part is a troubleshooting example about Git commands.
 
 ## Aditional notes
 
