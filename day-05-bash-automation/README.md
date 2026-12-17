@@ -12,7 +12,7 @@ Create a backup that:
 - It can be checked for contents.
 - It can be restored to a new path.
 
-Answer: [simple_backup.sh](/scripts/simple_backup.sh)
+Answer: [simple_backup.sh](./scripts/simple_backup.sh)
 
 ### 2. Linux Automated Backup Manager
 
@@ -37,7 +37,7 @@ Two important points:
 - First, the backup directory must not be located inside the source directory; ensure your script checks for this, or at the very least, implement proper validation to prevent such a scenario. 
 - Second, after creating the archive, verify its contents using a test operation to ensure that the archive is readable and can be extracted.
 
-Answer: [automated_backup_manager.sh](/scripts/automated_backup_manager.sh)
+Answer: [automated_backup_manager.sh](./scripts/automated_backup_manager.sh)
 
 **I can add this script to cron for daily backup:**
 1. Check the cron status
