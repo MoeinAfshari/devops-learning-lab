@@ -8,7 +8,7 @@ I have some Bash script examples and a main example that it's a log summary.
 - [Return values](./examples/2.return_values.sh)
 - [File inspector](./examples/3.file_inspector.sh)
 - [System tool](./examples/4.system_tool.sh)
-- [Error handling](./examples/error_handling.sh)
+- [Error handling](./examples/5.error_handling.sh)
 
 ## Troubleshooting
 
