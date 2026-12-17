@@ -1,4 +1,4 @@
-# Day 2: Initial Git & Github
+# Day 2 - Initial Git & Github
 
 ## Important Git commands
 
