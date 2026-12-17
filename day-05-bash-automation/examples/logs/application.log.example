@@ -1,0 +1,19 @@
+/bin/sh: 1: ./home/me/Documents/devOps/devops_practices/devops-learning-lab/day-05-bash-automation/scripts/automated_backup_manager.sh: not found
+========== Backups before 7 days ago ==========
+Total: 0
+Backup files: 
+
+
+Backup created and verified successfully: /home/me/test/backup/backup_2026-12-17_12-23-01_15302.tar.gz
+========== Backups before 7 days ago ==========
+Total: 0
+Backup files: 
+
+
+Backup created and verified successfully: /home/me/test/backup/backup_2026-12-17_12-24-01_15445.tar.gz
+========== Backups before 7 days ago ==========
+Total: 0
+Backup files: 
+
+
+Backup created and verified successfully: /home/me/test/backup/backup_2026-12-17_12-25-01_15608.tar.gz
