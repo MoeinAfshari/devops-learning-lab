@@ -1,0 +1,1 @@
+{"server-01": {"name": "web-01", "ip": "192.168.1.10", "role": "web", "status": "active", "disk_usage": 75}, "server-02": {"name": "web-02", "ip": "192.168.1.12", "role": "web", "status": "active"}, "server-03": {"name": "web-03", "ip": "192.168.1.11", "role": "web", "status": "inactive", "disk_usage": 83}}
