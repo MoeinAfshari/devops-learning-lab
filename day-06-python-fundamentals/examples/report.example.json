@@ -1,0 +1,49 @@
+{
+    "generated_at": "2026-12-26T08:28:10.982628+00:00",
+    "hostname": "Me",
+    "checks": {
+        "hostname": {
+            "command": [
+                "hostname"
+            ],
+            "status": "success",
+            "exit_code": 0,
+            "stdout": "Me\n",
+            "stderr": ""
+        },
+        "uptime": {
+            "command": [
+                "uptime",
+                "-p"
+            ],
+            "status": "success",
+            "exit_code": 0,
+            "stdout": "up 56 minutes\n",
+            "stderr": ""
+        },
+        "root_disk_usage": {
+            "command": [
+                "df",
+                "-h",
+                "/"
+            ],
+            "status": "success",
+            "exit_code": 0,
+            "stdout": "Filesystem      Size  Used Avail Use% Mounted on\n/dev/nvme0n1p2   31G   26G  3.7G  88% /\n",
+            "stderr": ""
+        },
+        "memory_usage": {
+            "command": [
+                "free",
+                "-h"
+            ],
+            "status": "success",
+            "exit_code": 0,
+            "stdout": "               total        used        free      shared  buff/cache   available\nMem:            15Gi       3.3Gi        10Gi       571Mi       2.6Gi        12Gi\nSwap:          7.5Gi          0B       7.5Gi\n",
+            "stderr": ""
+        }
+    },
+    "overall_status": "success",
+    "failure_counts": {}
+}
+
