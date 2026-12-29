@@ -14,6 +14,7 @@ Every day has some documentations, scripts, configurations, troubleshooting, ...
 - [Day 4 - Bash Scripting](/day-04-bash-scripting/notes.md)
 - [Day 5 - Bash Automation](/day-05-bash-automation/README.md)
 - [Day 6 - Python fundamentals](/day-06-python-fundamentals/README.md)
+- [Day 07 - Netwroking fundamentals](/day-07-networking-fundamentals/README.md)
 
 ## Structure of files
 
@@ -62,6 +63,12 @@ The current structure of files:
 │   │   ├── linux_command_execution.py
 │   │   ├── server_inventory.py
 │   │   └── system_health_reporter.py
+│   └── troubleshooting.md
+├── day-07-networking-fundamentals
+│   ├── network-design.md
+│   ├── notes.md
+│   ├── README.md
+│   ├── topology.txt
 │   └── troubleshooting.md
 └── README.md
 ```
